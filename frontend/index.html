@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>App Reviewer — Tools</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">AR</div>
+        <div>
+          <h1 class="title">App Reviewer</h1>
+          <p class="subtitle">Generate reports and send email digests from app reviews</p>
+        </div>
+      </div>
+      <nav class="header-actions">
+        <span class="version">v1.0</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="card hero">
+      <h2 class="card-title">Weekly Actions</h2>
+      <p class="muted">Run the actions below to generate an Excel summary or email the team. Actions are safe and idempotent.</p>
+
+      <div class="run-info">
+        <p class="muted">This page reviews Groww app reviews from the past 8 weeks and performs the weekly workflow:</p>
+        <ul class="run-list">
+          <li><strong>Product / Growth Teams</strong> → understand what to fix next</li>
+          <li><strong>Support Teams</strong> → know what users are saying &amp; acknowledging</li>
+          <li><strong>Leadership</strong> → quick weekly health pulse</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <button id="btn-run" class="btn primary large" aria-live="polite">
+          <span class="btn-icon" aria-hidden="true">⚡</span>
+          <span>Run Weekly Review</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <aside class="card info">
+      <h3 class="card-title small">Quick Notes</h3>
+      <ul class="notes">
+        <li>Buttons call your backend at <code>/api/generate_excel</code> and <code>/api/send_mail</code>.</li>
+        <li>See the frontend/README.md for example Flask endpoints to wire to your Python code.</li>
+        <li>Responsive, accessible, and optimized for speed.</li>
+      </ul>
+      <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+        <button id="btn-diagnose" class="btn secondary small">Diagnose Server Env</button>
+        <small class="muted">Check what SMTP env the server sees</small>
+      </div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" aria-hidden="true"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

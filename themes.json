@@ -1,0 +1,73 @@
+{
+  "themes": [
+    {
+      "name": "Payment Issues",
+      "description": "Users are facing problems with payment processing",
+      "count": 13,
+      "quotes": [
+        "Card declined but amount taken from bank",
+        "Payment processed but app shows failure and no receipt",
+        "Payment times out even on good network"
+      ],
+      "action_ideas": [
+        "Implement secure payment gateway",
+        "Provide clear error messages",
+        "Improve payment processing",
+        "Enhance error handling"
+      ]
+    },
+    {
+      "name": "Login Issues",
+      "description": "Users are experiencing various login issues",
+      "count": 6,
+      "quotes": [
+        "App refuses my credentials no matter what I do",
+        "Stuck on loading screen when I try to sign in"
+      ],
+      "action_ideas": [
+        "Fix login functionality",
+        "Improve OTP delivery"
+      ]
+    },
+    {
+      "name": "App Stability",
+      "description": "Users are reporting issues with app stability, including crashes and sluggish performance.",
+      "count": 6,
+      "quotes": [
+        "App crashed when I tried to place a trade",
+        "App becomes sluggish after many open tabs"
+      ],
+      "action_ideas": [
+        "Optimize memory usage",
+        "Improve crash handling"
+      ]
+    },
+    {
+      "name": "UI",
+      "description": "User Interface issues",
+      "count": 6,
+      "quotes": [
+        "App stops responding during load",
+        "Some buttons are not discoverable"
+      ],
+      "action_ideas": [
+        "Improve onboarding",
+        "Fix app crashes"
+      ]
+    },
+    {
+      "name": "Crash Reports",
+      "description": "Users are reporting frequent crashes of the app",
+      "count": 5,
+      "quotes": [
+        "App crashes while confirming payment every time",
+        "Screen freezes then app restarts unexpectedly"
+      ],
+      "action_ideas": [
+        "Optimize app for better performance",
+        "Fix crash-causing issues"
+      ]
+    }
+  ],
+  "summary": "Users are experiencing various issues with the app | App has some performance and layout issues | Users are experiencing various issues across multiple themes"
+}
